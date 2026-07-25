@@ -22,6 +22,7 @@ class LoginPage extends BasePage {
     }
 
     // Logout method
+    // ojsgjsjgdj
 }
 export { LoginPage };
 // const pages = new LoginPage();
