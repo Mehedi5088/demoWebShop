@@ -1,0 +1,15 @@
+{
+  "name": "ostad18",
+  "version": "1.0.0",
+  "description": "it is testing projects",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node base.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "selenium-webdriver": "^4.46.0"
+  }
+}
