@@ -21,6 +21,7 @@ class LoginPage extends BasePage {
         await this.driver.findElement(this.loginButton).click();
     }
 
+    // Logout method
 }
 export { LoginPage };
 // const pages = new LoginPage();
