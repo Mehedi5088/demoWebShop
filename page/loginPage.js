@@ -21,6 +21,7 @@ class LoginPage extends BasePage {
         await this.driver.findElement(this.loginButton).click();
     }
 
+    // data removed
 }
 export { LoginPage };
 // const pages = new LoginPage();
